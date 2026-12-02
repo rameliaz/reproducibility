@@ -1,5 +1,131 @@
 [
   {
+    "objectID": "reproducibility-id_short.html#agenda",
+    "href": "reproducibility-id_short.html#agenda",
+    "title": "Krisis Replikasi dan Kredibilitas Klaim Ilmiah",
+    "section": "AGENDA",
+    "text": "AGENDA\n\n\nKrisis Replikasi: Pengenalan Istilah, Bukti, dan Cakupannya\nApa Penyebabnya?\nSeperti Apa Klaim Ilmiah yang Epistemically Valuable?\nKesimpulan"
+  },
+  {
+    "objectID": "reproducibility-id_short.html#section",
+    "href": "reproducibility-id_short.html#section",
+    "title": "Krisis Replikasi dan Kredibilitas Klaim Ilmiah",
+    "section": "",
+    "text": "01\n\n\nKrisis Replikasi: Pengenalan Istilah, Bukti, dan Cakupannya"
+  },
+  {
+    "objectID": "reproducibility-id_short.html#mari-kita-mulai-dengan-sebuah-thought-experiment",
+    "href": "reproducibility-id_short.html#mari-kita-mulai-dengan-sebuah-thought-experiment",
+    "title": "Krisis Replikasi dan Kredibilitas Klaim Ilmiah",
+    "section": "Mari Kita Mulai dengan Sebuah Thought Experiment",
+    "text": "Mari Kita Mulai dengan Sebuah Thought Experiment\n\nAnda membaca sebuah temuan menarik di suatu jurnal top dan membayangkan paper ini akan menjadi landasan fundamental dari riset Anda.\n\n\nPertanyaan 1: Jika tim peneliti lain mencoba ulang studi yang sama dengan mengambil data baru, apakah mereka akan menemukan hasil yang sama?\nPertanyaan 2: Jika tim peneliti lain menganalisis ulang data asli dengan material asli dari penelitian tersebut, apakah mereka akan mendapatkan hasil yang sama persis seperti yang dilaporkan dalam artikel ilmiah tersebut?\nSecara intuitif, banyak yang berasumsi jawaban untuk keduanya adalah “ya, tentu saja! Paper ini, kan, sudah dipublikasikan di jurnal top Q1!”.\nSelama 15 tahun terakhir, para peneliti benar-benar mengeceknya dan jawabannya… membuat banyak orang kecewa."
+  },
+  {
+    "objectID": "reproducibility-id_short.html#agar-lebih-jelas-mari-kita-bedakan-tiga-hal-ini",
+    "href": "reproducibility-id_short.html#agar-lebih-jelas-mari-kita-bedakan-tiga-hal-ini",
+    "title": "Krisis Replikasi dan Kredibilitas Klaim Ilmiah",
+    "section": "Agar lebih jelas, mari kita bedakan tiga hal ini",
+    "text": "Agar lebih jelas, mari kita bedakan tiga hal ini\n\nBerdasarkan Barba (2018) dan The Turing Way, kebanyakan orang sering mencampuradukkan istilah-istilah ini:\n\n\n\n\nReproducibility (🇮🇩 “reka ulang”)\nData sama + analisis sama → hasil sama. Peneliti lain (atau tim peneliti yang sama) menjalankan ulang analisis yang sama, pada data yang sama, dan mendapatkan hasil yang sama persis seperti dilaporkan di artikel ilmiah. Resep dan bahan yang sama, dimasak ulang.\n\n\n\nReplicability (🇮🇩 “coba ulang”)\nData baru + metode sama → hasil serupa. Tim peneliti independen mengulang studi tersebut dengan partisipan baru dan menemukan kesimpulan yang sebanding dengan penelitian aslinya. Resep yang sama, dimasak menggunakan bahan yang baru.\n\n\n\nRobustness (🇮🇩 “keandalan”)\nData sama + analisis baru → hasil sama, atau setidaknya kesimpulan yang serupa. Temuan penelitian tetap stabil meskipun menggunakan strategi analitis yang berbeda. Resep dieksekusi dengan bahan yang sama, tetapi dengan teknik memasak yang berbeda."
+  },
+  {
+    "objectID": "reproducibility-id_short.html#hasil-coba-ulang",
+    "href": "reproducibility-id_short.html#hasil-coba-ulang",
+    "title": "Krisis Replikasi dan Kredibilitas Klaim Ilmiah",
+    "section": "Hasil Coba Ulang",
+    "text": "Hasil Coba Ulang\n\nBerapa banyak klaim ilmiah yang terkonfirmasi saat studinya dicoba ulang dengan data baru?\n\n\n\n\n36%\ndari 100 studi psikologi (Open Science Collaboration, 2015)\n\n\n46%\ndari 112 klaim ilmiah (dari 50 eksperimen yang diterbitkan di 23 artikel) di biologi kanker praklinis (Errington dkk., 2021). Awalnya, tim peneliti merencanakan untuk mencoba ulang 193 eksperimen dari 53 artikel dengan impact factor yang tinggi (2010–2012), tetapi hanya 50 eksperimen dari 23 artikel yang bisa dikerjakan.\n\n\n61%\ndari 18 eksperimen laboratorium ekonomi (Camerer dkk., 2016)\n\n\n49%\ndari 164 artikel yang dipilih acak (berisi 274 klaim) yang dicoba ulang dengan data baru di 6 disiplin di ilmu sosial dan perilaku, melalui project SCORE. Median effect size di studi coba ulang ini turun dari r = 0,25 menjadi 0,10 (Tyner dkk., 2026)\n\n\n\n\nBahkan ketika temuannya berhasil dicoba ulang, rata-rata effect size-nya hanya sekitar setengah dari yang dilaporkan pada awalnya (dikenal sebagai “The Decline Effect”)—project SCORE menemukan pola yang sama lagi pada 2026.\nKarena pola masalah ini terlihat dalam riset dalam skala besar, apa yang disebut media sebagai “krisis replikasi” sepertinya memang benar-benar terjadi."
+  },
+  {
+    "objectID": "reproducibility-id_short.html#apa-kata-para-peneliti",
+    "href": "reproducibility-id_short.html#apa-kata-para-peneliti",
+    "title": "Krisis Replikasi dan Kredibilitas Klaim Ilmiah",
+    "section": "Apa Kata Para Peneliti?",
+    "text": "Apa Kata Para Peneliti?\n\nNature menyurvei 1.576 peneliti dari berbagai disiplin ilmu (Baker, 2016).\n\n\n\n\n&gt;70%\npeneliti bidang kimia dan biologi pernah gagal mencoba ulang eksperimen peneliti lain\n\n\n&gt;50%\npeneliti bidang kimia, biologi, fisika, teknik, dan medis pernah gagal mencoba ulang eksperimen mereka sendiri\n\n\n~90%\nmenganggap ada krisis replikasi; dengan rincian 52% menyatakan krisisnya signifikan, dan 38% menyatakan ada slight crisis\n\n\n\n\n\n\n\n\n\n\nMayoritas ilmuwan yang berpartisipasi dalam survei ini mengakui bahwa krisis replikasi memang benar-benar terjadi."
+  },
+  {
+    "objectID": "reproducibility-id_short.html#bahkan-direka-ulang-pun-sulit",
+    "href": "reproducibility-id_short.html#bahkan-direka-ulang-pun-sulit",
+    "title": "Krisis Replikasi dan Kredibilitas Klaim Ilmiah",
+    "section": "Bahkan Direka Ulang pun Sulit",
+    "text": "Bahkan Direka Ulang pun Sulit\n\nMari lupakan proses coba ulang yang membutuhkan data baru. Bisakah klaim ilmiah direka ulang dari data dan material aslinya?\n\n\n\n\n22/67\nartikel di bidang ekonomi yang diterbitkan di 13 jurnal terkemuka bisa direka ulang tanpa menghubungi penulis (Chang & Li, 2015)\n\n\n11/35\nartikel yang diterbitkan di jurnal Cognition, yang mewajibkan data terbuka, bisa direka ulang tanpa bantuan penulis aslinya (Hardwicke dkk., 2018)\n\n\n1/14\nartikel yang memiliki badge open data di Psychological Science bisa direka ulang persis sama (Crüwell dkk., 2023)\n\n\n54%\ndari 143 klaim ilmiah di ilmu sosial dan perilaku bisa direka ulang persis sama dari data dan material riset aslinya (Miske dkk., 2026)"
+  },
+  {
+    "objectID": "reproducibility-id_short.html#section-1",
+    "href": "reproducibility-id_short.html#section-1",
+    "title": "Krisis Replikasi dan Kredibilitas Klaim Ilmiah",
+    "section": "",
+    "text": "02\n\n\nApa Penyebabnya?"
+  },
+  {
+    "objectID": "reproducibility-id_short.html#mengapa-krisis-ini-bisa-terjadi",
+    "href": "reproducibility-id_short.html#mengapa-krisis-ini-bisa-terjadi",
+    "title": "Krisis Replikasi dan Kredibilitas Klaim Ilmiah",
+    "section": "Mengapa Krisis Ini Bisa Terjadi?",
+    "text": "Mengapa Krisis Ini Bisa Terjadi?\n\nUmumnya, bukan semata-mata karena niat jahat/kecurangan, tetapi karena respons naluriah manusia yang mengikuti bagaimana sistem insentif bekerja.\n\n\nPublication selection bias: peneliti melaporkan hasil penelitiannya secara selektif, menyimpang dari prinsip bahwa temuan penelitian perlu dilaporkan secara lengkap, menyeluruh dan apa adanya (Bartoš, dkk., 2024).\n\nSebabnya, artikel ilmiah yang menyajikan temuan yang baru yang “positif” punya peluang lebih besar diterbitkan jurnal ilmiah. Akhirnya, hasil negatif/null umumnya tersembunyi (file drawer, atau suppresion of negative findings).\nAgar hasil penelitian yang negatif tadi publishable, maka perlu “dimodifikasi” agar hasilnya positif (conversion of negative results).\nIni menunjukkan bahwa literatur ilmiah terkontaminasi bias yang serius, sehingga tidak mencerminkan realitas yang sebenarnya ingin dijelaskan.\nKetika publication selection bias ini dikendalikan secara statistik, maka klaim ilmiah di bidang kedokteran, environmental science, psikologi, dan ekonomi substantially makin sulit ditemukan kembali (Bartoš, dkk., 2024)\nPublication selection bias adalah penyebab utama krisis replikasi dan merupakan downstream consequences atas penyebab lainnya yang akan diuraikan di bagian setelah ini."
+  },
+  {
+    "objectID": "reproducibility-id_short.html#mengapa-krisis-ini-bisa-terjadi-1",
+    "href": "reproducibility-id_short.html#mengapa-krisis-ini-bisa-terjadi-1",
+    "title": "Krisis Replikasi dan Kredibilitas Klaim Ilmiah",
+    "section": "Mengapa Krisis Ini Bisa Terjadi?",
+    "text": "Mengapa Krisis Ini Bisa Terjadi?\n\nUmumnya, bukan semata-mata karena niat jahat/kecurangan, tetapi karena respons naluriah manusia yang mengikuti bagaimana sistem insentif bekerja.\n\n\nPublish or perish: karier akademik dibangun berdasarkan jumlah publikasi, bukan kualitas substantifnya.\nQuestionable research practices (QRPs): area abu-abu antara praktik baik dan kecurangan akademik (John et al., 2012):\n\np-hacking: mencoba banyak analisis dan hanya melaporkan yang “berhasil”\nHARKing: Hypothesizing After the Results are Known — menyajikan temuan eksploratif seolah-olah memang sudah diprediksi sebelumnya (Kerr, 1998).\nPelaporan selektif (selective reporting) terhadap pengukuran, kondisi (eksperimen), atau temuan penelitian.\n\nThe garden of forking paths: bahkan tanpa niat buruk sekalipun, setiap dataset memungkinkan pilihan analisis yang sangat banyak dan sama-sama bisa dipertahankan secara metodologis, sehingga fleksibilitas dalam pilihan cara menganalisis data bisa meningkatkan false positive rate (Gelman & Loken, 2014)."
+  },
+  {
+    "objectID": "reproducibility-id_short.html#mengapa-krisis-ini-bisa-terjadi-2",
+    "href": "reproducibility-id_short.html#mengapa-krisis-ini-bisa-terjadi-2",
+    "title": "Krisis Replikasi dan Kredibilitas Klaim Ilmiah",
+    "section": "Mengapa Krisis Ini Bisa Terjadi?",
+    "text": "Mengapa Krisis Ini Bisa Terjadi?\n\nApa kata 1.576 peneliti yang disurvei Nature (Baker, 2016)?"
+  },
+  {
+    "objectID": "reproducibility-id_short.html#section-2",
+    "href": "reproducibility-id_short.html#section-2",
+    "title": "Krisis Replikasi dan Kredibilitas Klaim Ilmiah",
+    "section": "",
+    "text": "03\n\n\nSeperti Apa Klaim Ilmiah yang Epistemically Valuable?"
+  },
+  {
+    "objectID": "reproducibility-id_short.html#klaim-ilmiah-dan-coba-ulang",
+    "href": "reproducibility-id_short.html#klaim-ilmiah-dan-coba-ulang",
+    "title": "Krisis Replikasi dan Kredibilitas Klaim Ilmiah",
+    "section": "Klaim Ilmiah dan Coba Ulang",
+    "text": "Klaim Ilmiah dan Coba Ulang\n\nApakah semua klaim ilmiah yang punya nilai epistemik harus dapat dicoba ulang, direka ulang, dan selalu bertahan ketika diuji dengan cara yang berbeda?\n\n\nBarangkali, tidak semua klaim ilmiah perlu dicoba ulang, direka ulang atau dicek keandalan analisisnya?\n\nSelama klaim ilmiah mengandung tafsiran inferensi (e.g., asosiasi, kausalitas) dan dibatasi oleh data empirik, maka kegagalan dalam mencapai tiga aspek ini menunjukkan persoalan validitas atas klaim tersebut.\n\nBarangkali, ada fenomena-fenomena yang dipelajari di bidang ilmu tertentu akan selalu bounded dengan konteks (sosial) yang menyertainya?\n\nSelama fenomena/klaim ilmiah ini ditafsirkan sebagai inferensi dan dibatasi oleh data, maka konteks sosial ini harus dispesifikasi di dalam teori/hipotesis yang akan diuji sebagai boundary condition (lihat argumen saya di sini)."
+  },
+  {
+    "objectID": "reproducibility-id_short.html#klaim-ilmiah-dan-coba-ulang-1",
+    "href": "reproducibility-id_short.html#klaim-ilmiah-dan-coba-ulang-1",
+    "title": "Krisis Replikasi dan Kredibilitas Klaim Ilmiah",
+    "section": "Klaim Ilmiah dan Coba Ulang",
+    "text": "Klaim Ilmiah dan Coba Ulang\n\nApakah semua klaim ilmiah yang punya nilai epistemik harus dapat dicoba ulang, direka ulang, dan selalu bertahan ketika diuji dengan cara yang berbeda?\n\n\nBarangkali, cara terbaik untuk mempelajari suatu fenomena adalah justru dengan membiarkannya gagal dicoba ulang dan melihat faktor apa yang membuatnya gagal dicoba ulang?\n\nKetika tujuannya adalah theory/hypothesis generation, maka tujuan ini perlu dibuat eksplisit dan dipisahkan dengan riset yang tujuannya theory/hypothesis testing.\n\nBarangkali, krisis replikasi adalah sesuatu yang cenderung dilebih-lebihkan karena proses ini sangat normal dalam sains? (ingat paradigm shift yang diajukan Thomas Kuhn).\n\nKombinasi antara publication selection bias dan krisis replikasi menunjukkan ini bukan “krisis biasa” seperti yang digambarkan Kuhn.\n\nBarangkali, gagalnya coba ulang hanya menunjukkan tiadanya bukti atas suatu argumen/klaim, bukan berarti argumen/klaim tersebut tidak ada?\n\nKalau begitu, argumen teoretis yang melandasi hipotesis perlu dispesifikasikan dengan lebih baik agar ia bertahan di pengujian selanjutnya."
+  },
+  {
+    "objectID": "reproducibility-id_short.html#apa-yang-perlu-dilakukan-agar-klaim-ilmiah-epistemically-valuable",
+    "href": "reproducibility-id_short.html#apa-yang-perlu-dilakukan-agar-klaim-ilmiah-epistemically-valuable",
+    "title": "Krisis Replikasi dan Kredibilitas Klaim Ilmiah",
+    "section": "Apa yang Perlu Dilakukan Agar Klaim Ilmiah Epistemically Valuable?",
+    "text": "Apa yang Perlu Dilakukan Agar Klaim Ilmiah Epistemically Valuable?\n\nKrisis replikasi benar-benar terjadi dan merupakan masalah serius. Lalu, apa yang dapat dilakukan untuk mengatasi masalah ini?\n\n\nMemperkuat sistem tinjauan sejawat dan verifikasi\n\n…karena sistem tinjauan sejawat yang kita kenal selama ini terbukti tidak bekerja sebagaimana mestinya.\nReviewer membaca naskah dan jarang mengulang proses analisisnya.\nTidak dibayar, dikerjakan di sela pekerjaan lain, biasanya oleh dua atau tiga orang.\nBisa mendeteksi kesalahan yang tampak jelas di naskah, tetapi tidak dirancang untuk mendeteksi kesalahan yang mengendap dalam siklus penelitian.\nSeandainya ilmuwan adalah food influencer, apa yang harus dilakukan agar klaim ilmiahnya dapat “di-recook” ilmuwan lainnya?\n\nRegistered Report\n\nKalau publication selection bias adalah akarnya, bagaimana kalau proses tinjauan sejawat dimulai sebelum data dikumpulkan?\n…lalu jurnal akan tetap menerbitkan artikel tsb. terlepas seperti apapun hasilnya."
+  },
+  {
+    "objectID": "reproducibility-id_short.html#section-3",
+    "href": "reproducibility-id_short.html#section-3",
+    "title": "Krisis Replikasi dan Kredibilitas Klaim Ilmiah",
+    "section": "",
+    "text": "04\n\n\nKesimpulan"
+  },
+  {
+    "objectID": "reproducibility-id_short.html#kredibilitas-lahir-dari-verifikasi-bukan-dari-reputasi-jurnal",
+    "href": "reproducibility-id_short.html#kredibilitas-lahir-dari-verifikasi-bukan-dari-reputasi-jurnal",
+    "title": "Krisis Replikasi dan Kredibilitas Klaim Ilmiah",
+    "section": "Kredibilitas Lahir dari Verifikasi, Bukan dari Reputasi Jurnal",
+    "text": "Kredibilitas Lahir dari Verifikasi, Bukan dari Reputasi Jurnal\n\nTerbit di jurnal top Q1 bukan jaminan bahwa sebuah klaim ilmiah benar. Klaim ilmiah baru layak dipercaya jika ia dapat diverifikasi: direka ulang, dicoba ulang, dan tetap bertahan ketika dianalisis dengan cara yang berbeda.\n\n\nKrisis replikasi memang terjadi dan cakupannya lintas disiplin. Hanya sekitar separuh klaim ilmiah di ilmu sosial dan perilaku yang berhasil dicoba ulang, effect size-nya menyusut hingga setengahnya, dan bahkan dengan data serta material asli pun hanya 54% klaim yang bisa direka ulang persis sama.\nAkarnya sistemik, bukan semata-mata individual. Publication selection bias, yang dipupuk oleh budaya publish or perish dan QRPs, membuat literatur ilmiah tidak lagi mencerminkan realitas yang ingin dijelaskannya.\nTidak semua kegagalan berarti klaimnya keliru, tetapi klaim yang bersifat inferensial dan dibatasi data harus bisa diverifikasi. Konteks perlu dispesifikasi sebagai boundary condition, dan riset yang sifatnya eksploratif perlu dipisahkan secara eksplisit dari riset yang menguji teori secara confirmatory.\nSolusinya juga harus struktural: verifikasi (reka ulang) menjadi bagian dari tinjauan sejawat, dan Registered Report memutus ketergantungan publikasi pada hasil penelitian.\nJadi, ketika Anda membaca temuan menarik di jurnal top lagi, pertanyaannya bukan lagi “di jurnal apa paper ini terbit?”, melainkan “bisakah klaim ini diverifikasi?”"
+  },
+  {
+    "objectID": "reproducibility-id_short.html#section-4",
+    "href": "reproducibility-id_short.html#section-4",
+    "title": "Krisis Replikasi dan Kredibilitas Klaim Ilmiah",
+    "section": "",
+    "text": "Dr. Rizqy Amelia Zein\nCenter for Advanced Internet Studies (CAIS) & Universitas Airlangga\nE-mail: amelia.zein@cais-research.de · Homepage: rameliaz.github.io\n\n\n\n\n\n\n\nTerima kasih!\n\n\n\nCenter for Advanced Internet Studies (CAIS) gGmbH\nKonrad-Zuse-Str. 2a, 44801 Bochum\n\n\ninfo@cais-research.de\n+49 234 9531 5000\nwww.cais-research.de"
+  },
+  {
     "objectID": "reproducibility_unesa.html#agenda",
     "href": "reproducibility_unesa.html#agenda",
     "title": "How Psychological Research Can Be Made Reproducible",
@@ -810,5 +936,131 @@
     "title": "Agar Riset Dapat Direka Ulang",
     "section": "",
     "text": "Dr. Rizqy Amelia Zein\nCenter for Advanced Internet Studies (CAIS) & Universitas Airlangga\nE-mail: amelia.zein@cais-research.de · Homepage: rameliaz.github.io\n\n\n\n\n\n\n\nTerima kasih!\nSelamat datang & selamat memulai perjalanan doktoral Anda😉🎉\n\n\n\nCenter for Advanced Internet Studies (CAIS) gGmbH\nKonrad-Zuse-Str. 2a, 44801 Bochum\n\n\ninfo@cais-research.de\n+49 234 9531 5000\nwww.cais-research.de"
+  },
+  {
+    "objectID": "reproducibility_short.html#agenda",
+    "href": "reproducibility_short.html#agenda",
+    "title": "The Replication Crisis and the Credibility of Scientific Claims",
+    "section": "AGENDA",
+    "text": "AGENDA\n\n\nThe Replication Crisis: Terms, Evidence, and Scope\nWhat Causes It?\nWhat Makes a Scientific Claim Epistemically Valuable?\nConclusion"
+  },
+  {
+    "objectID": "reproducibility_short.html#section",
+    "href": "reproducibility_short.html#section",
+    "title": "The Replication Crisis and the Credibility of Scientific Claims",
+    "section": "",
+    "text": "01\n\n\nThe Replication Crisis: Terms, Evidence, and Scope"
+  },
+  {
+    "objectID": "reproducibility_short.html#lets-start-with-a-thought-experiment",
+    "href": "reproducibility_short.html#lets-start-with-a-thought-experiment",
+    "title": "The Replication Crisis and the Credibility of Scientific Claims",
+    "section": "Let’s Start with a Thought Experiment",
+    "text": "Let’s Start with a Thought Experiment\n\nYou read an exciting finding in a top journal and imagine that this paper will become a fundamental building block of your own research.\n\n\nQuestion 1: If another research team repeated the same study, collecting new data, would they find the same result?\nQuestion 2: If another research team reanalyzed the original data with the original materials of that study, would they get exactly the same results as reported in the article?\nIntuitively, many people assume the answer to both is “yes, of course! This paper was published in a top Q1 journal!”\nOver the past 15 years, researchers have actually checked, and the answer… has disappointed a lot of people."
+  },
+  {
+    "objectID": "reproducibility_short.html#to-be-clear-lets-distinguish-three-things",
+    "href": "reproducibility_short.html#to-be-clear-lets-distinguish-three-things",
+    "title": "The Replication Crisis and the Credibility of Scientific Claims",
+    "section": "To Be Clear, Let’s Distinguish Three Things",
+    "text": "To Be Clear, Let’s Distinguish Three Things\n\nFollowing Barba (2018) and The Turing Way, these terms are often mixed up:\n\n\n\n\nReproducibility\nSame data + same analysis → same results. Other researchers (or the same team) rerun the same analysis on the same data and get exactly the results reported in the article. Same recipe, same ingredients, cooked again.\n\n\n\nReplicability\nNew data + same method → similar results. An independent research team repeats the study with new participants and reaches conclusions comparable to the original. Same recipe, cooked with fresh ingredients.\n\n\n\nRobustness\nSame data + new analysis → same results, or at least similar conclusions. The findings hold up even when a different analytical strategy is used. Same ingredients, but a different cooking technique."
+  },
+  {
+    "objectID": "reproducibility_short.html#replication-results",
+    "href": "reproducibility_short.html#replication-results",
+    "title": "The Replication Crisis and the Credibility of Scientific Claims",
+    "section": "Replication Results",
+    "text": "Replication Results\n\nHow many scientific claims are confirmed when the study is repeated with new data?\n\n\n\n\n36%\nof 100 psychology studies (Open Science Collaboration, 2015)\n\n\n46%\nof 112 claims (from 50 experiments published in 23 articles) in preclinical cancer biology (Errington et al., 2021). The team originally planned to replicate 193 experiments from 53 high-impact factor articles (2010–2012), but only 50 experiments from 23 articles could be carried out.\n\n\n61%\nof 18 laboratory experiments in economics (Camerer et al., 2016)\n\n\n49%\nof 164 randomly selected articles (containing 274 claims) replicated with new data across 6 disciplines in the social and behavioral sciences, through the SCORE project. The median effect size in these replications dropped from r = 0.25 to 0.10 (Tyner et al., 2026)\n\n\n\n\nEven when findings do replicate, the average effect size is only about half of what was originally reported (known as “The Decline Effect”), and the SCORE project found the same pattern again in 2026.\nBecause this pattern shows up in research at scale, what the media calls the “replication crisis” does seem to be real."
+  },
+  {
+    "objectID": "reproducibility_short.html#what-do-researchers-say",
+    "href": "reproducibility_short.html#what-do-researchers-say",
+    "title": "The Replication Crisis and the Credibility of Scientific Claims",
+    "section": "What Do Researchers Say?",
+    "text": "What Do Researchers Say?\n\nNature surveyed 1,576 researchers across disciplines (Baker, 2016).\n\n\n\n\n&gt;70%\nof researchers in chemistry and biology have failed to replicate another researcher’s experiment\n\n\n&gt;50%\nof researchers in chemistry, biology, physics, engineering, and medicine have failed to replicate their own experiments\n\n\n~90%\nbelieve there is a replication crisis: 52% call it a significant crisis, and 38% a slight crisis\n\n\n\n\n\n\n\n\n\n\nMost of the scientists in this survey acknowledge that the replication crisis is real."
+  },
+  {
+    "objectID": "reproducibility_short.html#even-reproducing-is-hard",
+    "href": "reproducibility_short.html#even-reproducing-is-hard",
+    "title": "The Replication Crisis and the Credibility of Scientific Claims",
+    "section": "Even Reproducing Is Hard",
+    "text": "Even Reproducing Is Hard\n\nForget replication, which requires new data. Can scientific claims be reproduced from their original data and materials?\n\n\n\n\n22/67\neconomics articles published in 13 leading journals could be reproduced without contacting the authors (Chang & Li, 2015)\n\n\n11/35\narticles published in Cognition, which mandates open data, could be reproduced without help from the original authors (Hardwicke et al., 2018)\n\n\n1/14\narticles with an open data badge in Psychological Science could be reproduced exactly (Crüwell et al., 2023)\n\n\n54%\nof 143 claims in the social and behavioral sciences could be reproduced exactly from the original data and materials (Miske et al., 2026)"
+  },
+  {
+    "objectID": "reproducibility_short.html#section-1",
+    "href": "reproducibility_short.html#section-1",
+    "title": "The Replication Crisis and the Credibility of Scientific Claims",
+    "section": "",
+    "text": "02\n\n\nWhat Causes It?"
+  },
+  {
+    "objectID": "reproducibility_short.html#why-did-this-crisis-happen",
+    "href": "reproducibility_short.html#why-did-this-crisis-happen",
+    "title": "The Replication Crisis and the Credibility of Scientific Claims",
+    "section": "Why Did This Crisis Happen?",
+    "text": "Why Did This Crisis Happen?\n\nUsually not out of malice or fraud, but because people respond instinctively to the way the incentive system works.\n\n\nPublication selection bias: researchers report their results selectively, departing from the principle that findings should be reported completely, thoroughly, and as they are (Bartoš et al., 2024).\n\nThe reason is that articles presenting new, “positive” findings are more likely to be published. As a result, negative/null results generally stay hidden (file drawer, or suppression of negative findings).\nTo make negative results publishable, they have to be “modified” until they turn positive (conversion of negative results).\nThis means the scientific literature is contaminated by serious bias, so it no longer reflects the reality it set out to explain.\nWhen publication selection bias is controlled for statistically, scientific claims in medicine, environmental science, psychology, and economics become substantially harder to find again (Bartoš et al., 2024).\nPublication selection bias is the main cause of the replication crisis, and it is a downstream consequence of the other causes described next."
+  },
+  {
+    "objectID": "reproducibility_short.html#why-did-this-crisis-happen-1",
+    "href": "reproducibility_short.html#why-did-this-crisis-happen-1",
+    "title": "The Replication Crisis and the Credibility of Scientific Claims",
+    "section": "Why Did This Crisis Happen?",
+    "text": "Why Did This Crisis Happen?\n\nUsually not out of malice or fraud, but because people respond instinctively to the way the incentive system works.\n\n\nPublish or perish: academic careers are built on the number of publications, not their substantive quality.\nQuestionable research practices (QRPs): the gray zone between good practice and academic misconduct (John et al., 2012):\n\np-hacking: trying many analyses and reporting only the ones that “worked”\nHARKing: Hypothesizing After the Results are Known, presenting exploratory findings as if they had been predicted in advance (Kerr, 1998).\nSelective reporting of measures, (experimental) conditions, or findings.\n\nThe garden of forking paths: even without bad intent, every dataset allows a huge number of analytic choices that are all methodologically defensible, so flexibility in how the data are analyzed can inflate the false positive rate (Gelman & Loken, 2014)."
+  },
+  {
+    "objectID": "reproducibility_short.html#why-did-this-crisis-happen-2",
+    "href": "reproducibility_short.html#why-did-this-crisis-happen-2",
+    "title": "The Replication Crisis and the Credibility of Scientific Claims",
+    "section": "Why Did This Crisis Happen?",
+    "text": "Why Did This Crisis Happen?\n\nWhat did the 1,576 researchers surveyed by Nature say (Baker, 2016)?"
+  },
+  {
+    "objectID": "reproducibility_short.html#section-2",
+    "href": "reproducibility_short.html#section-2",
+    "title": "The Replication Crisis and the Credibility of Scientific Claims",
+    "section": "",
+    "text": "03\n\n\nWhat Makes a Scientific Claim Epistemically Valuable?"
+  },
+  {
+    "objectID": "reproducibility_short.html#scientific-claims-and-replication",
+    "href": "reproducibility_short.html#scientific-claims-and-replication",
+    "title": "The Replication Crisis and the Credibility of Scientific Claims",
+    "section": "Scientific Claims and Replication",
+    "text": "Scientific Claims and Replication\n\nMust every scientific claim with epistemic value be replicable, reproducible, and always hold up when tested in different ways?\n\n\nPerhaps not every scientific claim needs to be replicated, reproduced, or checked for analytic robustness?\n\nAs long as a claim involves an inferential interpretation (e.g., association, causality) and is constrained by empirical data, failing on these three aspects points to a problem with the claim’s validity.\n\nPerhaps the phenomena studied in some fields will always be bounded by the (social) context that surrounds them?\n\nAs long as such phenomena/claims are interpreted as inferences and constrained by data, that social context has to be specified in the theory/hypothesis being tested as a boundary condition (see my argument here, in Indonesian)."
+  },
+  {
+    "objectID": "reproducibility_short.html#scientific-claims-and-replication-1",
+    "href": "reproducibility_short.html#scientific-claims-and-replication-1",
+    "title": "The Replication Crisis and the Credibility of Scientific Claims",
+    "section": "Scientific Claims and Replication",
+    "text": "Scientific Claims and Replication\n\nMust every scientific claim with epistemic value be replicable, reproducible, and always hold up when tested in different ways?\n\n\nPerhaps the best way to study a phenomenon is precisely to let it fail to replicate and look at which factors made it fail?\n\nWhen the goal is theory/hypothesis generation, that goal needs to be made explicit and kept separate from research aimed at theory/hypothesis testing.\n\nPerhaps the replication crisis is overstated, since this process is perfectly normal in science? (recall the paradigm shift proposed by Thomas Kuhn).\n\nThe combination of publication selection bias and the replication crisis shows this is not an “ordinary crisis” of the kind Kuhn described.\n\nPerhaps a failed replication only shows an absence of evidence for an argument/claim, not that the argument/claim is absent?\n\nIf so, the theoretical argument underlying the hypothesis needs to be specified better so that it survives the next test."
+  },
+  {
+    "objectID": "reproducibility_short.html#what-does-it-take-for-scientific-claims-to-be-epistemically-valuable",
+    "href": "reproducibility_short.html#what-does-it-take-for-scientific-claims-to-be-epistemically-valuable",
+    "title": "The Replication Crisis and the Credibility of Scientific Claims",
+    "section": "What Does It Take for Scientific Claims to Be Epistemically Valuable?",
+    "text": "What Does It Take for Scientific Claims to Be Epistemically Valuable?\n\nThe replication crisis is real and it is a serious problem. So what can be done about it?\n\n\nStrengthen peer review and verification\n\n…because peer review as we know it has been shown not to work the way it should.\nReviewers read the manuscript and rarely rerun the analysis.\nUnpaid, done in between other work, usually by two or three people.\nCan catch errors that are visible in the manuscript, but is not designed to catch errors buried in the research cycle.\nIf scientists were food influencers, what would they have to do so that other scientists could “recook” their claims?\n\nRegistered Reports\n\nIf publication selection bias is the root cause, what if peer review started before the data were collected?\n…and the journal then publishes the article regardless of what the results turn out to be."
+  },
+  {
+    "objectID": "reproducibility_short.html#section-3",
+    "href": "reproducibility_short.html#section-3",
+    "title": "The Replication Crisis and the Credibility of Scientific Claims",
+    "section": "",
+    "text": "04\n\n\nConclusion"
+  },
+  {
+    "objectID": "reproducibility_short.html#credibility-comes-from-verification-not-from-journal-reputation",
+    "href": "reproducibility_short.html#credibility-comes-from-verification-not-from-journal-reputation",
+    "title": "The Replication Crisis and the Credibility of Scientific Claims",
+    "section": "Credibility Comes from Verification, Not from Journal Reputation",
+    "text": "Credibility Comes from Verification, Not from Journal Reputation\n\nPublication in a top Q1 journal does not guarantee that a scientific claim is true. A claim only deserves trust if it can be verified: reproduced, replicated, and still standing when analyzed in a different way.\n\n\nThe replication crisis is real and it cuts across disciplines. Only about half of the claims in the social and behavioral sciences replicate, their effect sizes shrink by up to half, and even with the original data and materials only 54% of claims can be reproduced exactly.\nThe roots are systemic, not merely individual. Publication selection bias, fed by the publish or perish culture and QRPs, means the scientific literature no longer reflects the reality it aims to explain.\nNot every failure means the claim is wrong, but claims that are inferential and constrained by data must be verifiable. Context needs to be specified as a boundary condition, and exploratory research needs to be explicitly separated from confirmatory theory-testing research.\nThe solutions have to be structural too: verification (reproduction) becomes part of peer review, and Registered Reports break the dependence of publication on results.\nSo the next time you read an exciting finding in a top journal, the question is no longer “which journal was this paper published in?”, but “can this claim be verified?”"
+  },
+  {
+    "objectID": "reproducibility_short.html#section-4",
+    "href": "reproducibility_short.html#section-4",
+    "title": "The Replication Crisis and the Credibility of Scientific Claims",
+    "section": "",
+    "text": "Dr. Rizqy Amelia Zein\nCenter for Advanced Internet Studies (CAIS) & Universitas Airlangga\nE-mail: amelia.zein@cais-research.de · Homepage: rameliaz.github.io\n\n\n\n\n\n\n\nThank you!\n\n\n\nCenter for Advanced Internet Studies (CAIS) gGmbH\nKonrad-Zuse-Str. 2a, 44801 Bochum\n\n\ninfo@cais-research.de\n+49 234 9531 5000\nwww.cais-research.de"
   }
 ]

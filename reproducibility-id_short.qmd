@@ -1,12 +1,12 @@
 ---
 title: "Krisis Replikasi dan Kredibilitas Klaim Ilmiah"
-subtitle: ""
+subtitle: "Bagaimana sebaiknya mengkalibrasi kepercayaan kita pada klaim ilmiah?"
 author:
   - "Dr. Rizqy Amelia Zein"
 institute:
   - "Research Data & Methods Team, Center for Advanced Internet Studies (CAIS)"
   - "Department of Psychology, Universitas Airlangga"
-event: ""
+event: "Muhammadiyah Scholar Forum #2"
 format:
   cais-revealjs:
     logo: img/Transparent.png
@@ -200,7 +200,7 @@ Umumnya, bukan semata-mata karena niat jahat/kecurangan, tetapi karena respons n
 - ***Publication selection bias***: peneliti melaporkan hasil penelitiannya secara selektif, menyimpang dari prinsip bahwa temuan penelitian perlu dilaporkan secara lengkap, menyeluruh dan apa adanya ([Bartoš, dkk., 2024](https://researchonline.lse.ac.uk/id/eprint/122107/)). 
   * Sebabnya, artikel ilmiah yang menyajikan temuan yang baru yang "positif" punya peluang lebih besar diterbitkan jurnal ilmiah. Akhirnya, hasil negatif/*null* umumnya tersembunyi ([*file drawer*](https://web.ma.utexas.edu/users/mks/statmistakes/filedrawer.html), atau [*suppresion of negative findings*](https://researchonline.lse.ac.uk/id/eprint/122107/)).
   * Agar hasil penelitian yang negatif tadi *publishable*, maka perlu "dimodifikasi" agar hasilnya positif ([*conversion of negative results*](https://researchonline.lse.ac.uk/id/eprint/122107/)).
-  * Ini menunjukkan bahwa literatur ilmiah terkontaminasi bias yang serius, sehingga tidak mencerminkan realitas yang sebenarrnya ingin dijelaskan.
+  * Ini menunjukkan bahwa literatur ilmiah terkontaminasi bias yang serius, sehingga tidak mencerminkan realitas yang sebenarnya ingin dijelaskan.
   * Ketika *publication selection bias* ini dikendalikan secara statistik, maka klaim ilmiah di bidang kedokteran, *environmental science*, psikologi, dan ekonomi *substantially* makin sulit ditemukan kembali ([Bartoš, dkk., 2024](https://researchonline.lse.ac.uk/id/eprint/122107/))
   * *Publication selection bias* adalah penyebab utama krisis replikasi dan merupakan *downstream consequences* atas penyebab lainnya yang akan diuraikan di bagian setelah ini.
 

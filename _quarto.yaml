@@ -10,6 +10,8 @@ project:
     - reproducibility.qmd
     - reproducibility-id.qmd
     - reproducibility_unesa.qmd
+    - reproducibility_short.qmd
+    - reproducibility-id_short.qmd
 
 website:
   title: "Reproducibility"

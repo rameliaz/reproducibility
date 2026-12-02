@@ -1,0 +1,362 @@
+---
+title: "The Replication Crisis and the Credibility of Scientific Claims"
+subtitle: "How can we calibrate our trust in scientific findings published in academic journals?"
+author:
+  - "Dr. Rizqy Amelia Zein"
+institute:
+  - "Research Data & Methods Team, Center for Advanced Internet Studies (CAIS)"
+  - "Department of Psychology, Universitas Airlangga"
+event: "Muhammadiyah Scholar Forum #2"
+format:
+  cais-revealjs:
+    logo: img/Transparent.png
+    footer: "Reproducible Research | Zein | 2026"
+    auto-stretch: false
+    chalkboard: true
+---
+
+## AGENDA {.agenda-slide}
+<!-- Klasse: .agenda-slide -->
+
+1. The Replication Crisis: Terms, Evidence, and Scope
+2. What Causes It?
+3. What Makes a Scientific Claim Epistemically Valuable?
+4. Conclusion
+
+## {.section-slide}
+<!-- Zwischentitelfolie 01 -->
+
+::: {.section-number}
+01
+:::
+
+::: {.section-bubble}
+The Replication Crisis: Terms, Evidence, and Scope
+:::
+
+## Let's Start with a Thought Experiment
+
+::: {.lead}
+You read an exciting finding in a top journal and imagine that this paper will become a fundamental building block of your own research.
+:::
+
+::: {.incremental}
+
+- **Question 1:** If another research team repeated *the same study, collecting new data*, would they find the same result?
+- **Question 2:** If another research team reanalyzed *the original data with the original materials* of that study, would they get exactly the same results as reported in the article?
+- Intuitively, many people assume the answer to both is "*yes, of course! This paper was published in a top Q1 journal!*"
+- Over the past 15 years, researchers have actually checked, and the answer... **has disappointed a lot of people**.
+
+:::
+
+## To Be Clear, Let's Distinguish Three Things {.columns-slide}
+
+::: {.lead}
+Following [Barba (2018)](https://arxiv.org/abs/1802.03311) and [The Turing Way](https://book.the-turing-way.org/), these terms are often mixed up:
+:::
+
+::: {.columns-area}
+::: {.col-item}
+[<i class="fa-solid fa-rotate-right"></i>]{.col-icon}
+
+### Reproducibility
+
+**Same data + same analysis → same results.** Other researchers (or the same team) rerun the same analysis on the same data and get exactly the results reported in the article. ***Same recipe, same ingredients, cooked again.***
+:::
+::: {.col-item}
+[<i class="fa-solid fa-people-group"></i>]{.col-icon}
+
+### Replicability
+
+**New data + same method → similar results.** An independent research team repeats the study with new participants and reaches conclusions comparable to the original. ***Same recipe, cooked with fresh ingredients.***
+:::
+::: {.col-item}
+[<i class="fa-solid fa-lightbulb"></i>]{.col-icon}
+
+### Robustness
+
+**Same data + new analysis → same results, or at least similar conclusions.** The findings hold up even when a different analytical strategy is used. ***Same ingredients, but a different cooking technique.***
+:::
+:::
+
+## Replication Results
+
+::: {.lead}
+How many scientific claims are confirmed when the study is repeated with new data?
+:::
+
+::: {.infographic}
+::: {.infographic-cols}
+::: {.infographic-item}
+[36%]{.stat}
+
+of 100 **psychology** studies ([Open Science Collaboration, 2015](https://www.science.org/doi/10.1126/science.aac4716))
+:::
+::: {.infographic-item}
+[46%]{.stat}
+
+of 112 claims (from 50 experiments published in 23 articles) in **preclinical cancer biology** ([Errington et al., 2021](https://elifesciences.org/articles/71601)). The team originally planned to replicate 193 experiments from 53 high-impact factor articles (2010–2012), but only 50 experiments from 23 articles could be carried out.
+:::
+::: {.infographic-item}
+[61%]{.stat}
+
+of 18 laboratory experiments in **economics** ([Camerer et al., 2016](https://www.science.org/doi/10.1126/science.aaf0918))
+:::
+::: {.infographic-item}
+[49%]{.stat}
+
+of 164 randomly selected articles (containing 274 claims) replicated with *new* data across **6 disciplines** in the social and behavioral sciences, through the [SCORE project](https://www.cos.io/score). The median effect size in these replications dropped from *r* = 0.25 to 0.10 ([Tyner et al., 2026](https://www.nature.com/articles/s41586-025-10078-y))
+:::
+:::
+:::
+
+::: {.incremental}
+
+- Even when findings do replicate, the average effect size is **only about half** of what was originally reported (known as "[The Decline Effect](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2019.02874/full)"), and the [SCORE project](https://www.forbes.com/sites/michaeltnietzel/2026/04/04/only-about-half-of-social-science-results-can-be-replicated-finds-new-study/) found the same pattern again in 2026.
+- Because this pattern shows up in research at scale, what the media calls the **"[replication crisis](https://www.nature.com/articles/d41586-026-00955-5)"** does seem to be real.
+
+:::
+
+## What Do Researchers Say?
+
+::: {.lead}
+*Nature* surveyed 1,576 researchers across disciplines ([Baker, 2016](https://www.nature.com/articles/533452a.pdf)).
+:::
+
+::: {.infographic}
+::: {.infographic-cols}
+::: {.infographic-item}
+[>70%]{.stat}
+
+of researchers in chemistry and biology have failed to replicate another researcher's experiment
+:::
+::: {.infographic-item}
+[>50%]{.stat}
+
+of researchers in chemistry, biology, physics, engineering, and medicine have failed to replicate **their own** experiments
+:::
+::: {.infographic-item}
+[~90%]{.stat}
+
+believe there is a replication crisis: 52% call it a significant crisis, and 38% a slight crisis
+:::
+:::
+:::
+
+::: {.callout-note appearance="simple" .fragment}
+Most of the scientists in this survey acknowledge that the replication crisis is real.
+:::
+
+## Even Reproducing Is Hard
+
+::: {.lead}
+Forget replication, which requires new data. Can scientific claims be reproduced from their original data and materials?
+:::
+
+::: {.infographic}
+::: {.infographic-cols}
+::: {.infographic-item}
+[22/67]{.stat}
+
+**economics** articles published in 13 leading journals could be reproduced without contacting the authors ([Chang & Li, 2015](https://www.federalreserve.gov/econresdata/feds/2015/files/2015083pap.pdf))
+:::
+::: {.infographic-item}
+[11/35]{.stat}
+
+articles published in *Cognition*, which mandates open data, could be reproduced without help from the original authors ([Hardwicke et al., 2018](https://royalsocietypublishing.org/doi/10.1098/rsos.180448))
+:::
+::: {.infographic-item}
+[1/14]{.stat}
+
+articles with an [open data badge](https://www.cos.io/initiatives/badges) in *Psychological Science* could be reproduced exactly ([Crüwell et al., 2023](https://journals.sagepub.com/doi/10.1177/09567976221140828))
+:::
+::: {.infographic-item}
+[54%]{.stat}
+
+of 143 claims in the social and behavioral sciences could be reproduced exactly from the original data and materials ([Miske et al., 2026](https://www.nature.com/articles/s41586-026-10203-5))
+:::
+:::
+:::
+
+## {.section-slide}
+<!-- Zwischentitelfolie 02 -->
+
+::: {.section-number}
+02
+:::
+
+::: {.section-bubble}
+What Causes It?
+:::
+
+## Why Did This Crisis Happen?
+
+::: {.lead}
+Usually not out of malice or fraud, but because people respond instinctively to the way the incentive system works.
+:::
+
+::: {.incremental}
+
+- **Publication selection bias**: researchers report their results selectively, departing from the principle that findings should be reported completely, thoroughly, and as they are ([Bartoš et al., 2024](https://researchonline.lse.ac.uk/id/eprint/122107/)).
+  * The reason is that articles presenting new, "positive" findings are more likely to be published. As a result, negative/null results generally stay hidden ([file drawer](https://web.ma.utexas.edu/users/mks/statmistakes/filedrawer.html), or [suppression of negative findings](https://researchonline.lse.ac.uk/id/eprint/122107/)).
+  * To make negative results publishable, they have to be "modified" until they turn positive ([conversion of negative results](https://researchonline.lse.ac.uk/id/eprint/122107/)).
+  * This means the scientific literature is contaminated by serious bias, so it no longer reflects the reality it set out to explain.
+  * When publication selection bias is controlled for statistically, scientific claims in medicine, environmental science, psychology, and economics become substantially harder to find again ([Bartoš et al., 2024](https://researchonline.lse.ac.uk/id/eprint/122107/)).
+  * Publication selection bias is the main cause of the replication crisis, and it is a downstream consequence of the other causes described next.
+
+:::
+
+## Why Did This Crisis Happen?
+
+::: {.lead}
+Usually not out of malice or fraud, but because people respond instinctively to the way the incentive system works.
+:::
+
+::: {.incremental}
+
+- **Publish or perish**: academic careers are built on the *number* of publications, not their substantive quality.
+- **Questionable research practices (QRPs)**: the gray zone between good practice and academic misconduct ([John et al., 2012](https://journals.sagepub.com/doi/10.1177/0956797611430953)):
+  - ***p*-hacking**: trying many analyses and reporting only the ones that "worked"
+  - **HARKing**: Hypothesizing After the Results are Known, presenting exploratory findings as if they had been predicted in advance ([Kerr, 1998](https://journals.sagepub.com/doi/10.1207/s15327957pspr0203_4)).
+  - **Selective reporting** of measures, (experimental) conditions, or findings.
+- **The garden of forking paths**: even without bad intent, every dataset allows a huge number of analytic choices that are all methodologically defensible, so flexibility in how the data are analyzed can inflate the false positive rate ([Gelman & Loken, 2014](http://www.stat.columbia.edu/~gelman/research/unpublished/p_hacking.pdf)).
+
+:::
+
+## Why Did This Crisis Happen?
+
+::: {.lead}
+What did the 1,576 researchers surveyed by *Nature* say ([Baker, 2016](https://www.nature.com/articles/533452a.pdf))?
+:::
+
+![](img/causes.png){fig-align="center"}
+
+## {.section-slide}
+<!-- Zwischentitelfolie 03 -->
+
+::: {.section-number}
+03
+:::
+
+::: {.section-bubble}
+What Makes a Scientific Claim Epistemically Valuable?
+:::
+
+## Scientific Claims and Replication
+
+::: {.lead}
+Must every scientific claim with epistemic value be replicable, reproducible, and always hold up when tested in different ways?
+:::
+
+::: {.incremental}
+
+- Perhaps not every scientific claim needs to be replicated, reproduced, or checked for analytic robustness?
+  * As long as a claim involves an inferential interpretation (e.g., association, causality) and is constrained by empirical data, failing on these three aspects points to a problem with the claim's validity.
+- Perhaps the phenomena studied in some fields will always be bounded by the (social) context that surrounds them?
+  * As long as such phenomena/claims are interpreted as inferences and constrained by data, that social context has to be specified in the theory/hypothesis being tested as a boundary condition (see [my argument here](https://sciencewatchdog.id/2026/06/18/kuanti-vs-kuali-mana-yang-sahih-menentukan-kebenaran/), in Indonesian).
+:::
+
+## Scientific Claims and Replication
+
+::: {.lead}
+Must every scientific claim with epistemic value be replicable, reproducible, and always hold up when tested in different ways?
+:::
+
+::: {.incremental}
+
+- Perhaps the best way to study a phenomenon is precisely to let it fail to replicate and look at which factors made it fail?
+  * When the goal is theory/hypothesis generation, that goal needs to be made explicit and kept separate from research aimed at theory/hypothesis testing.
+- Perhaps the replication crisis is overstated, since this process is perfectly normal in science? (recall the paradigm shift proposed by Thomas Kuhn).
+  * The combination of publication selection bias and the replication crisis shows this is not an "ordinary crisis" of the kind Kuhn described.
+- Perhaps a failed replication only shows an *absence of evidence* for an argument/claim, not that the argument/claim is *absent*?
+  * If so, the theoretical argument underlying the hypothesis needs to be specified better so that it survives the next test.
+:::
+
+## What Does It Take for Scientific Claims to Be Epistemically Valuable?
+
+::: {.lead}
+The replication crisis is real and it is a serious problem. So what can be done about it?
+:::
+
+::: {.incremental}
+* Strengthen peer review and verification
+  + ...because peer review as we know it has been shown not to work the way it should.
+  + Reviewers read the manuscript and rarely rerun the analysis.
+  + Unpaid, done in between other work, usually by two or three people.
+  + Can catch errors that are visible in the manuscript, but is not designed to catch errors buried in the research cycle.
+  + If scientists were food influencers, what would they have to do so that other scientists could "recook" their claims?
+* [Registered Reports](https://onlinelibrary.wiley.com/doi/abs/10.1111/add.12728)
+  + If publication selection bias is the root cause, what if peer review started before the data were collected?
+  + ...and the journal then publishes the article regardless of what the results turn out to be.
+:::
+
+## {.section-slide}
+<!-- Zwischentitelfolie 04 -->
+
+::: {.section-number}
+04
+:::
+
+::: {.section-bubble}
+Conclusion
+:::
+
+## Credibility Comes from Verification, Not from Journal Reputation
+
+::: {.lead}
+Publication in a top Q1 journal does not guarantee that a scientific claim is true. A claim only deserves trust if it can be verified: reproduced, replicated, and still standing when analyzed in a different way.
+:::
+
+::: {.incremental}
+
+- **The replication crisis is real and it cuts across disciplines.** Only about half of the claims in the social and behavioral sciences replicate, their effect sizes shrink by up to half, and even with the original data and materials only 54% of claims can be reproduced exactly.
+- **The roots are systemic, not merely individual.** Publication selection bias, fed by the publish or perish culture and QRPs, means the scientific literature no longer reflects the reality it aims to explain.
+- **Not every failure means the claim is wrong**, but claims that are inferential and constrained by data must be verifiable. Context needs to be specified as a boundary condition, and exploratory research needs to be explicitly separated from confirmatory theory-testing research.
+- **The solutions have to be structural too**: verification (reproduction) becomes part of peer review, and Registered Reports break the dependence of publication on results.
+- So the next time you read an exciting finding in a top journal, the question is no longer "*which journal was this paper published in?*", but "**can this claim be verified?**"
+
+:::
+
+## {.closing-slide .no-footer}
+
+::: {.closing-left}
+::: {.closing-contact-box}
+**Dr. Rizqy Amelia Zein**\
+Center for Advanced Internet Studies (CAIS) & Universitas Airlangga\
+E-mail: [amelia.zein@cais-research.de](mailto:amelia.zein@cais-research.de) · Homepage: [rameliaz.github.io](https://rameliaz.github.io/)
+:::
+
+::: {.closing-cais-logo}
+![](img/Transparent.png)
+:::
+:::
+
+::: {.closing-right}
+::: {.closing-text}
+Thank you!
+
+:::
+
+::: {.closing-bottom}
+::: {.closing-org}
+Center for Advanced Internet Studies (CAIS) gGmbH
+
+Konrad-Zuse-Str. 2a, 44801 Bochum
+:::
+
+::: {.closing-contact-info}
+[info@cais-research.de](mailto:info@cais-research.de)\
++49 234 9531 5000\
+[www.cais-research.de](https://www.cais-research.de)
+:::
+
+::: {.closing-social}
+<a href="https://www.linkedin.com/company/center-for-advanced-internet-studies" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+<a href="https://bsky.app/profile/cais-research.bsky.social" title="Bluesky"><i class="fa-brands fa-bluesky"></i></a>
+<a href="https://www.instagram.com/caisnrw/" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+<a href="https://mastodon.social/@CAISnrw" title="Mastodon"><i class="fa-brands fa-mastodon"></i></a>
+<a href="https://www.facebook.com/CenterforAdvancedInternetStudies" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+<a href="https://www.youtube.com/channel/UClCqAar9lGav5spwJOJgrUw" title="YouTube"><i class="fa-brands fa-youtube"></i></a>
+:::
+:::
+:::
